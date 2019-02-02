@@ -3,4 +3,4 @@
 * git branch X
 * git checkout X
 * git push 
-* git git push origin X
+* git push origin X
