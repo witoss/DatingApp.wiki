@@ -6,4 +6,7 @@ After installation of alertify when trying to use it I got js error:
 Solution for that was to restart the server. The reason is that I edited angular.json which is a project configuration and for changes to take place process has to be restarted.
 
 # ngx-bootstrap
- npm install ngx-bootstrap@3.0.1 --save
+npm install ngx-bootstrap@3.0.1 --save
+
+# bootswatch
+npm install bootswatch@4.2.1
