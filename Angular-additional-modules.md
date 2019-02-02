@@ -1,3 +1,4 @@
+# Alertify 
 After installation of alertify when trying to use it I got js error:
 
 "alertify is not defined"
